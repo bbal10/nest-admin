@@ -3,6 +3,15 @@
   "version": "0.1.0",
   "description": "Standalone CLI for @nestadmin (init, eject, sync, createsuperuser, doctor)",
   "license": "MIT",
+  "homepage": "https://github.com/bbal10/nest-admin#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bbal10/nest-admin.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/bbal10/nest-admin/issues"
+  },
   "keywords": ["nestjs", "admin", "cli", "nestadmin", "typeorm"],
   "engines": {
     "node": ">=20.0.0"

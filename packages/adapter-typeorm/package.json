@@ -3,6 +3,15 @@
   "version": "0.1.0",
   "description": "TypeORM adapter for @nestadmin/core",
   "license": "MIT",
+  "homepage": "https://github.com/bbal10/nest-admin#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bbal10/nest-admin.git",
+    "directory": "packages/adapter-typeorm"
+  },
+  "bugs": {
+    "url": "https://github.com/bbal10/nest-admin/issues"
+  },
   "keywords": ["nestjs", "admin", "typeorm", "nestadmin"],
   "engines": {
     "node": ">=20.0.0"

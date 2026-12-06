@@ -3,6 +3,15 @@
   "version": "0.1.0",
   "description": "Zero-Config + Progressive Eject native admin panel core for NestJS",
   "license": "MIT",
+  "homepage": "https://github.com/bbal10/nest-admin#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bbal10/nest-admin.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/bbal10/nest-admin/issues"
+  },
   "keywords": ["nestjs", "admin", "admin-panel", "htmx", "ssr", "zero-config"],
   "engines": {
     "node": ">=20.0.0"
