@@ -1,6 +1,6 @@
 {
   "name": "@nestadmin/core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-Config + Progressive Eject native admin panel core for NestJS",
   "license": "MIT",
   "homepage": "https://github.com/bbal10/nest-admin#readme",
