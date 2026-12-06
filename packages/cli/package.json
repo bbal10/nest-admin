@@ -1,0 +1,33 @@
+{
+  "name": "nestadmin",
+  "version": "0.1.0",
+  "description": "Standalone CLI for @nestadmin (init, eject, sync, createsuperuser, doctor)",
+  "license": "MIT",
+  "keywords": ["nestjs", "admin", "cli", "nestadmin", "typeorm"],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "bin": {
+    "nestadmin": "./dist/cli.mjs"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.10.1",
+    "citty": "^0.1.6",
+    "ts-morph": "^25.0.1"
+  }
+}
