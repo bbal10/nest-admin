@@ -1,5 +1,5 @@
 {
-  "name": "nestadmin",
+  "name": "@nestadmin/cli",
   "version": "0.1.0",
   "description": "Standalone CLI for @nestadmin (init, eject, sync, createsuperuser, doctor)",
   "license": "MIT",

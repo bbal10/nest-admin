@@ -25,7 +25,7 @@ app.setGlobalPrefix('api', {
 Jalankan perintah berikut pada pipeline CI/CD proyek Anda:
 
 ```bash
-npx nestadmin doctor
+npx @nestadmin/cli doctor
 ```
 
 Pastikan tidak ada peringatan `Admin Registry Sync` maupun `Production Security`.

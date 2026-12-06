@@ -12,7 +12,7 @@
 ## Quickstart (Zero-Config)
 
 ```bash
-npx nestadmin init
+npx @nestadmin/cli init
 ```
 
 Or install manually:
@@ -48,7 +48,7 @@ Start your NestJS server and visit `http://localhost:3000/admin`.
 ## Progressive Eject (Customizing a Resource)
 
 ```bash
-npx nestadmin eject User
+npx @nestadmin/cli eject User
 ```
 
 ```ts
@@ -89,11 +89,11 @@ export class UserAdmin extends BaseAdmin<User> {
 
 | Command | Description |
 |---|---|
-| `npx nestadmin init` | Detect PM & ORM, install packages, and idempotently inject `AdminModule` into `src/app.module.ts` |
-| `npx nestadmin eject [Model]` | Generate `src/admin/resources/<slug>.admin.ts` with Smart Defaults and sync registry |
-| `npx nestadmin sync` | Deterministically rebuild `src/admin/admin.registry.ts` |
-| `npx nestadmin createsuperuser` | Invoke `auth.createSuperUser` against your compiled NestJS `AppModule` |
-| `npx nestadmin doctor` | Validate setup, peer versions, registry sync, and production auth configuration |
+| `npx @nestadmin/cli init` | Detect PM & ORM, install packages, and idempotently inject `AdminModule` into `src/app.module.ts` |
+| `npx @nestadmin/cli eject [Model]` | Generate `src/admin/resources/<slug>.admin.ts` with Smart Defaults and sync registry |
+| `npx @nestadmin/cli sync` | Deterministically rebuild `src/admin/admin.registry.ts` |
+| `npx @nestadmin/cli createsuperuser` | Invoke `auth.createSuperUser` against your compiled NestJS `AppModule` |
+| `npx @nestadmin/cli doctor` | Validate setup, peer versions, registry sync, and production auth configuration |
 
 ---
 
