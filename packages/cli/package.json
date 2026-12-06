@@ -1,6 +1,6 @@
 {
   "name": "@nestadmin/cli",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Standalone CLI for @nestadmin (init, eject, sync, createsuperuser, doctor)",
   "license": "MIT",
   "homepage": "https://github.com/bbal10/nest-admin#readme",

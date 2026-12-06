@@ -8,7 +8,7 @@ import { syncCommand } from './commands/sync';
 const main = defineCommand({
   meta: {
     name: 'nestadmin',
-    version: '0.1.1',
+    version: '0.1.2',
     description: 'CLI for @nestadmin (Zero-Config + Progressive Eject NestJS Admin)',
   },
   subCommands: {

@@ -65,17 +65,17 @@ export function runDoctor(cwd: string): DoctorCheck[] {
 
   // 3. Check NestJS peer compatibility
   const nestCommon = String(deps['@nestjs/common'] ?? '');
-  if (nestCommon && /(10|11)\./.test(nestCommon)) {
+  if (nestCommon && /(10|11|12)\./.test(nestCommon)) {
     checks.push({
       name: 'NestJS Version',
       status: 'ok',
-      message: `@nestjs/common ${nestCommon} kompatibel (v10/v11).`,
+      message: `@nestjs/common ${nestCommon} kompatibel (v10/v11/v12).`,
     });
   } else if (nestCommon) {
     checks.push({
       name: 'NestJS Version',
       status: 'warn',
-      message: `@nestjs/common ${nestCommon} mungkin tidak kompatibel (dukungan resmi: v10 & v11).`,
+      message: `@nestjs/common ${nestCommon} mungkin tidak kompatibel (dukungan resmi: v10, v11 & v12).`,
     });
   }
 

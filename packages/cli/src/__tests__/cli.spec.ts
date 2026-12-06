@@ -26,7 +26,7 @@ describe('nestadmin CLI generators & scanner', () => {
       JSON.stringify({
         name: 'fixture-app',
         dependencies: {
-          '@nestjs/common': '^11.0.0',
+          '@nestjs/common': '^12.0.0',
           '@nestadmin/core': '^0.1.0',
           '@nestadmin/typeorm': '^0.1.0',
           typeorm: '^0.3.20',

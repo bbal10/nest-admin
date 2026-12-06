@@ -22,7 +22,7 @@ pnpm add -D @nestadmin/cli
 | `npx @nestadmin/cli eject [Model]` | Scan `@Entity()` classes, generate `src/admin/resources/<slug>.admin.ts` with Smart Defaults (non-destructive unless `--force`), and sync `admin.registry.ts` |
 | `npx @nestadmin/cli sync` | Deterministically rebuild `src/admin/admin.registry.ts` in alphabetical order |
 | `npx @nestadmin/cli createsuperuser` | Invoke `auth.createSuperUser` against your compiled NestJS `AppModule` |
-| `npx @nestadmin/cli doctor` | Validate setup, NestJS v10/v11 compatibility, registry sync, and production security configuration |
+| `npx @nestadmin/cli doctor` | Validate setup, NestJS v10/v11/v12 compatibility, registry sync, and production security configuration |
 
 ## Documentation
 

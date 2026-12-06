@@ -1,6 +1,6 @@
 # @nestadmin/core
 
-**Zero-Config + Progressive Eject** native admin panel core for **NestJS** (v10 & v11).
+**Zero-Config + Progressive Eject** native admin panel core for **NestJS** (v10, v11 & v12).
 
 - **Zero-Config Instant Start:** Auto-discovers ORM entities at `/admin` with automatic sensitive-field masking, smart default columns, search, sort, filters, pagination, and full CRUD.
 - **Progressive Eject:** Customize only the resources you need via `@Admin(Model)` + `extends BaseAdmin<T>` with full NestJS Dependency Injection, `@AdminDisplay` virtual columns, `@AdminAction` bulk actions, and lifecycle hooks.
